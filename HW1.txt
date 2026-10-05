@@ -1,0 +1,65 @@
+# Client & Server :- 
+
+A client is a device or software that requests data or a service, while a server 
+is a powerful system that stores resources and responds to those requests
+
+like example :- 
+if i searched in chrome about a wikipedia than i request to server 
+wikipedia give a response from its server
+
+• The Client: Your Google Chrome browser.
+• The Request: When you type "wikipedia.com" and hit enter, Chrome packages a request 
+asking for Wikipedia's homepage.
+• The Server: Wikipedia's remote computers. They receive Chrome's request, pull up the correct 
+webpage files, and send them back across the internet.
+• The Response: Chrome receives those files and displays the text and images you see on your 
+screen.
+
+# List of APIS , Their Meanings and functions :-
+
+1) OpenWeatherMap API :-
+     Provides current weather data, forecasts, and historical weather for any location.
+Functions :-
+Current Weather Data  – Get current temperature, humidity, wind speed, pressure, weather 
+condition, etc.
+Weather Forecast  – Get weather forecasts for upcoming hours/days.
+Weather Alerts  – Get alerts for severe weather conditions such as storms, heavy rain, 
+or extreme temperatures.
+
+2) JSONPlaceholder :- 
+   Provides realistic fake data (like blog posts, user comments, and todos)
+    for testing and prototyping.
+Functions :- 
+GET Posts – Fetch posts
+GET Users – Fetch user information
+GET Comments – Fetch comments
+
+3) Cat Facts API :- 
+    Returns random, interesting facts about cats and lists of breeds
+Functions :-
+Get a random cat fact
+Get multiple cat facts
+Get a specific number of facts
+
+4) REST Countries API :- 
+   Supplies detailed information about countries worldwide, including capital cities, 
+   flags, currencies, and languages.
+Functions :- 
+Get all countries
+Search country by name
+Get countries by region
+
+5) PokeAPI :- 
+   A comprehensive, read-only database containing detailed information on 
+   Pokémon species, items, moves, and abilities.
+Functions :- 
+Get Pokémon by name
+Get Pokémon list
+Get Pokémon abilities
+
+Method	    Purpose	                        Example
+GET	    Read/fetch data	                    Get user details
+POST	Create new data	                    Create a new user
+PUT	    Replace/update the whole resource	Replace complete user profile
+PATCH	Update part of a resource	        Change only user's email
+DELETE	Remove data	Delete a user
