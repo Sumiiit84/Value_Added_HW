@@ -1,0 +1,38 @@
+# Time Complexity :-
+            Time Complexity is a therotical measure that describe how the running time of an 
+            algorithm increases relative to the size of the input data.
+
+# Space Complexity :- 
+            Space complexity is the total amount of memory space an algorithm requires to run 
+            and complete its execution as a function of the input size
+
+# Difference between Mathematics and DSA
+Mathematics	                                    DSA
+Deals with mathematical concepts	    Deals with organizing data and solving problems
+Uses formulas, equations, logic	        Uses data structures + algorithms
+Example: \(2^n\)	                    Example: Binary Search
+Example: probability	                Example: Sorting
+Helps understand complexity and logic	Applies that logic to programming
+
+Q. is hashtable linear or nonlinear and why
+ANS :- A HashTable is a Non-Linear Data structure
+
+Why?
+
+A linear data structure stores elements in a sequential order, 
+where elements are connected one after another.
+
+Examples:
+
+Array → 10 → 20 → 30 → 40
+Linked List → 10 → 20 → 30
+
+A Hash Table does not organize data based on a simple sequential relationship. 
+Instead, it uses a hash function to map a key to a position (index) in a table.
+
+Example:
+
+Key        Hash Function       Index
+"Apple"    hash("Apple")   →     3
+"Banana"   hash("Banana")  →     7
+"Cat"      hash("Cat")     →     1
